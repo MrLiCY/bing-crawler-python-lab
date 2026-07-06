@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments and local config
+.venv/
+.env
+
+# Browser runtime state
+browser-profile/
+browser-profile-headless-capture/
+
+# Bing diagnostics
+debug-bing-pages/
+debug-bing-headless.html
+debug-bing-headless.png
+debug-bing-verification.html
+debug-bing-verification.png
+debug-bing-verification-full.html
+debug-bing-verification-full.png
+debug-bing-verification-full.txt
+browser-profile-*/
